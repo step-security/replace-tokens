@@ -1,0 +1,22 @@
+name: "Test typescript-action"
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v7
+    - uses: actions/setup-node@v7
+      with:
+        node-version: 24
+    - run: npm ci
+    - run: npm run build
+    - run: npm run package
+    - run: npm test
+    - uses: ./
+      with:
+        files: 'test*.txt'
