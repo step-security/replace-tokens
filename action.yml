@@ -1,0 +1,16 @@
+name: "Replace tokens"
+description: "Replace tokens in files"
+author: "step-security"
+inputs:
+  tokenPrefix:
+    description: "Token prefix used to identify tokens to replace"
+    default: "#{"
+  tokenSuffix:
+    description: "Token suffix used to identify tokens to replace"
+    default: "}#"
+  files:
+    description: "Glob expression, file name, or JSON array of glob/file names to process"
+    required: true
+runs:
+  using: "node24"
+  main: "dist/index.js"
