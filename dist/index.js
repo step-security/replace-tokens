@@ -10860,7 +10860,7 @@ module.exports = function runProcessors(contents, processor, file) {
   const result = {file};
 
   const newContents = processors.reduce((contents, processor) => {
-    return processor(contents);
+    return processor(contents, file);
   }, contents);
 
   result.hasChanged = (newContents !== contents);
