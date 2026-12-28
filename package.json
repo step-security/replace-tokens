@@ -23,7 +23,7 @@
   "publisher": "step-security",
   "license": "MIT",
   "dependencies": {
-    "@actions/core": "^1.10.1",
+    "@actions/core": "^3.0.1",
     "replace-in-file": "^7.1.0",
     "axios": "^1.21.1"
   },
